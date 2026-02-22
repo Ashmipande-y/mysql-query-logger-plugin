@@ -1,0 +1,1 @@
+INSTALL PLUGIN query_logger SONAME 'query_logger.so';

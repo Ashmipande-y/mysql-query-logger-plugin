@@ -1,0 +1,1 @@
+UNINSTALL PLUGIN query_logger;
